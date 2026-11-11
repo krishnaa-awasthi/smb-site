@@ -53,7 +53,7 @@ export const siteConfig = {
   servedAreas: [] as string[],
   establishedYear: '1997',
   hours: '10 AM - 10 PM',
-  fssai: 'qwerty123456789',
+  fssai: '12723045000278',
   whatsappNumber:
     process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ??
     '',
