@@ -14,11 +14,9 @@ import { VegMark } from '@/components/ui/VegMark';
 
 interface BestsellerCardProps {
   product: Product;
-  /** Every second card sits a little lower, as in the approved design. */
   offset?: boolean;
 }
 
-/** Boxed card with an arch photo, price for the default size and a quick Add button. */
 export function BestsellerCard({ product, offset }: BestsellerCardProps) {
   const { toast } = useToast();
   const variant = product.variants[0];

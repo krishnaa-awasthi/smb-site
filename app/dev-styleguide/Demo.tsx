@@ -5,7 +5,6 @@ import { Button } from '@/components/ui/Button';
 import { Sheet } from '@/components/ui/Sheet';
 import { useToast } from '@/components/ui/Toast';
 
-/** Interactive pieces of the temporary style guide (sheet and toast triggers). */
 export function Demo() {
   const [side, setSide] = useState<'right' | 'bottom' | 'left' | null>(null);
   const { toast } = useToast();
