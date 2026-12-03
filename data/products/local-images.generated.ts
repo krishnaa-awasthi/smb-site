@@ -16,6 +16,10 @@ export const localProductImages: Record<string, LocalProductImage> =
     "src": "/images/products/anjeer-roll.png",
     "alt": "Anjeer Roll product photo"
   },
+  "badam-roll": {
+    "src": "/images/products/badam-roll.png",
+    "alt": "Badam Roll product photo"
+  },
   "butter-masala-dosa": {
     "src": "/images/products/butter-masala-dosa.png",
     "alt": "Butter Masala Dosa product photo"
@@ -35,6 +39,10 @@ export const localProductImages: Record<string, LocalProductImage> =
   "chole-bhature": {
     "src": "/images/products/chole-bhature.png",
     "alt": "Chole Bhature product photo"
+  },
+  "churmur-laddo": {
+    "src": "/images/products/churmur-laddo.png",
+    "alt": "Churmur Laddo product photo"
   },
   "dodha-barfi": {
     "src": "/images/products/dodha-barfi.png",
@@ -60,9 +68,25 @@ export const localProductImages: Record<string, LocalProductImage> =
     "src": "/images/products/kaju-jalebi.png",
     "alt": "Kaju Jalebi product photo"
   },
+  "kaju-katli": {
+    "src": "/images/products/kaju-katli.png",
+    "alt": "Kaju Katli product photo"
+  },
   "khajoor-mewa-laddo": {
     "src": "/images/products/khajoor-mewa-laddo.png",
     "alt": "Khajoor Mewa Laddo product photo"
+  },
+  "kheerkadam": {
+    "src": "/images/products/kheerkadam.png",
+    "alt": "Kheerkadam product photo"
+  },
+  "kheerkadam-copy": {
+    "src": "/images/products/kheerkadam%20copy.png",
+    "alt": "Kheerkadam Copy product photo"
+  },
+  "khoya-gilori": {
+    "src": "/images/products/khoya-gilori.png",
+    "alt": "Khoya Gilori product photo"
   },
   "magdal": {
     "src": "/images/products/magdal.png",
@@ -75,6 +99,10 @@ export const localProductImages: Record<string, LocalProductImage> =
   "manchurian-dry-gravy": {
     "src": "/images/products/manchurian-dry-gravy.png",
     "alt": "Manchurian Dry Gravy product photo"
+  },
+  "marwadi-laddo": {
+    "src": "/images/products/marwadi-laddo.png",
+    "alt": "Marwadi Laddo product photo"
   },
   "masala-dosa": {
     "src": "/images/products/masala-dosa.jpeg",
@@ -135,6 +163,10 @@ export const localProductImages: Record<string, LocalProductImage> =
   "paper-dosa": {
     "src": "/images/products/paper-dosa.png",
     "alt": "Paper Dosa product photo"
+  },
+  "pattisha": {
+    "src": "/images/products/pattisha.png",
+    "alt": "Pattisha product photo"
   },
   "pav-bhaji": {
     "src": "/images/products/pav-bhaji.png",
